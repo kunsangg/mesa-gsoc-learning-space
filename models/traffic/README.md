@@ -41,7 +41,7 @@ One road length, one number of cars and one braking chance were tested, so this 
 
 ## AI use
 
-Built with step-by-step help from Claude (AI), which wrote most of the code and this README's description.
+Built with help from an AI assistant.
 
 ## What I learned
 

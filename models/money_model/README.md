@@ -23,7 +23,7 @@ In one run, 43 of the 100 people ended with $0 and the richest had $5.
 
 ## AI use
 
-Built with step-by-step help from Claude (AI), which wrote most of the code.
+Built with help from an AI assistant.
 
 ## What I learned
 
