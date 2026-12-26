@@ -24,8 +24,8 @@ class Car(mesa.Agent):
 
 
 class Traffic(mesa.Model):
-    def __init__(self, cars, brake_chance, robots):
-        super().__init__()
+    def __init__(self, cars, brake_chance, robots, rng=None):
+        super().__init__(rng=rng)
         self.brake_chance = brake_chance
         robot_spots = self.random.sample(range(cars), robots)
         for i in range(cars):
@@ -46,7 +46,7 @@ class Traffic(mesa.Model):
 for robots in [0, 3, 6, 9, 12, 15]:
     total = 0
     for run in range(20):
-        world = Traffic(cars=15, brake_chance=0.3, robots=robots)
+        world = Traffic(cars=15, brake_chance=0.3, robots=robots, rng=run)
         for _ in range(300):
             world.step()
             total += sum(car.speed for car in world.agents) / 15

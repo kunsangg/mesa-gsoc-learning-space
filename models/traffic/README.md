@@ -16,20 +16,20 @@ python graph.py
 
 ## Results
 
-Average of 20 runs of 300 steps each:
+Average of 20 runs of 300 steps each, with seeds 0 to 19, so you should get the same numbers:
 
 | Robot cars (of 15) | Average speed |
 |---|---|
-| 0 | 1.71 |
+| 0 | 1.69 |
 | 3 | 1.84 |
 | 6 | 2.02 |
 | 9 | 2.26 |
-| 12 | 2.59 |
+| 12 | 2.58 |
 | 15 | 2.99 |
 
 ![Average speed by number of self-driving cars](graph.png)
 
-The last 3 robot cars raised the average speed about three times as much as the first 3 (+0.40 compared with +0.13).
+The last 3 robot cars raised the average speed about three times as much as the first 3 (+0.41 compared with +0.15).
 
 ## Limits
 
