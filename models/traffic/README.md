@@ -45,4 +45,6 @@ Built with step-by-step help from Claude (AI), which wrote most of the code and 
 
 ## What I learned
 
-_To be written._
+I didn't expect the last three robots to help about three times more than the first three. The hard part was actually reading what the code did and understanding the basic use of the terminal.
+
+Next, I would like to try drivers on their phones who brake more.
