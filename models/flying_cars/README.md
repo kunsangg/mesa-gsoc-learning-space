@@ -25,17 +25,37 @@ Each car floats about 1 m above a magnetic road. It also has a magnet at the fro
 | Magnets on | 0 | 72 km/h |
 | Magnets off | 8.0 (6 to 9) | 61 km/h |
 
+## Flying over each other
+
+![Ten flying cars passing over each other in 3D](highway.gif)
+
+A fast car goes up when it gets close to a slower one, flies over it and comes back down. Cars turn pink as they rise. Heights are drawn about 3.5 times bigger than real.
+
+Going up is expensive. The road's magnet gets weaker with height⁴, so floating twice as high needs a magnet 16 times stronger, and 3 m needs 81 times. At 2 m a car still hits the roof of the car below, so they pass at 3 m.
+
+30 runs of 2 minutes each, speeds averaged after the first 40 seconds:
+
+| | Crashed | Car with the weakest engine | Car with the strongest engine | Average of all cars |
+|---|---|---|---|---|
+| Stuck in line | 0 | 71 km/h | 72 km/h | 72 km/h |
+| Allowed to pass | 0 | 63 km/h | 80 km/h | 72 km/h |
+
+Passing lets fast cars go faster, but the average stays the same. In a line, the magnets make fast cars push slow ones forward, and slow cars hold fast ones back.
+
 ## What I noticed
 
 When the magnets are on, the cars don't crash. They move at a uniform speed without any accidents. When the magnets are off, I see accidents at intervals between the cars.
 
+In the 3D view, I see a perfect overtake by the cars. When I let them climb only 2 m, they crashed.
+
 ## What's next
 
-I want to generate 3D models with real physics, and I want the car to actually be able to function on highways in the future. For now it's just a prototype in a simulation.
+The cars are simple boxes for now. I want to generate 3D models with real physics, and I want the car to actually be able to function on highways in the future. For now it's just a prototype in a simulation.
 
 ## Limits
 
-- The road is a loop with one lane, and nobody brakes suddenly.
+- The road is a loop with one lane, plus the space above it for passing. Nobody brakes suddenly.
+- Air resistance and engine power are the same at every height, and the extra power for climbing is not counted.
 - The magnet strengths were chosen to make the model work. They are not based on real magnets.
 - A crash only slows a car to the speed of the car ahead.
 
@@ -45,10 +65,16 @@ I want to generate 3D models with real physics, and I want the car to actually b
 pip install mesa matplotlib
 python model.py
 python watch.py
+python height.py
+python passing.py
+python highway.py
+python watch3d.py
 ```
 
-`python watch.py save` saves the animation as a GIF.
+`height.py` tests how much power it takes to go higher, `passing.py` shows one car flying over another, `highway.py` compares 10 cars with and without passing, and `watch3d.py` shows them in 3D.
+
+Add `save` after `watch.py` or `watch3d.py` to save the animation as a GIF.
 
 ## AI use
 
-The idea and the observations are mine. I used an AI assistant to build the code, run the 30-run comparison and write the technical parts of this page.
+The idea and the observations are mine. I used an AI assistant to build the code, run the 30-run comparisons and write the technical parts of this page.
