@@ -101,6 +101,14 @@ python watch_launch.py
 
 Add `save` after any of the `watch` files to save the animation as a GIF.
 
-## AI use
+## Who did what
 
-The idea and the observations are mine. I used an AI assistant to build the code, run the 30-run comparisons and write the technical parts of this page.
+**Me:**
+
+- Came up with flying cars that use magnets, and chose where the project goes: 3D, overtaking and the landslide.
+- Set the landslide rules: detect it early, keep a safe distance, follow the car ahead and fly 10 m above the top.
+- Chose to solve the height problem with a magnetic boost.
+- Ran the experiments, and found that cars crash if they climb only 2 m.
+- Wrote the observations.
+
+**AI assistant:** I used it as a tool to turn my ideas into code, suggest ways to make them work, run the repeated tests and write the technical parts of this page.
