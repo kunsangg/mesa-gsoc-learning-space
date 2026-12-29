@@ -42,6 +42,27 @@ Going up is expensive. The road's magnet gets weaker with height⁴, so floating
 
 Passing lets fast cars go faster, but the average stays the same. In a line, the magnets make fast cars push slow ones forward, and slow cars hold fast ones back.
 
+## Crossing a landslide
+
+![Cars launched over a landslide by magnets](launch.gif)
+
+A landslide 20 m tall and 60 m long blocks the road, and 20 cars have to get past it. Cars turn pink while they fly without any magnet.
+
+**First try: hold the cars up.** Each car sees the landslide 150 m ahead, keeps a safe distance, follows the car in front and flies 10 m above the top. It works, but floating at 30 m needs a magnet 810,000 times stronger than normal.
+
+**Second try: launch them.** Magnets in the road speed up one car at a time to 112 km/h, a ramp turns that speed upwards, and the car lands on a second ramp. The push is only about half the car's weight, because the magnets work close to the car.
+
+30 runs each:
+
+| | Hold at 30 m | Launch |
+|---|---|---|
+| Crashed (of 20) | 0 | 0 |
+| Highest point | 30 m | 28 m |
+| Time for all 20 cars | about 67 s | about 123 s |
+| Magnets | 810,000 times stronger | push of half the car's weight |
+
+Without waiting their turn, up to 11 of the 20 cars crashed. At 94 km/h the launch is too slow and the car hits the rocks.
+
 ## What I noticed
 
 When the magnets are on, the cars don't crash. They move at a uniform speed without any accidents. When the magnets are off, I see accidents at intervals between the cars.
@@ -58,6 +79,7 @@ The cars are simple boxes for now. I want to generate 3D models with real physic
 - Air resistance and engine power are the same at every height, and the extra power for climbing is not counted.
 - The magnet strengths were chosen to make the model work. They are not based on real magnets.
 - A crash only slows a car to the speed of the car ahead.
+- The launch needs two ramps about 15 m tall, and passengers feel about 2.6 times their weight at the bottom of the ramp. The cars never tip over in the air.
 
 ## Run it
 
@@ -69,11 +91,15 @@ python height.py
 python passing.py
 python highway.py
 python watch3d.py
+python landslide.py
+python watch_landslide.py
+python launch.py
+python watch_launch.py
 ```
 
-`height.py` tests how much power it takes to go higher, `passing.py` shows one car flying over another, `highway.py` compares 10 cars with and without passing, and `watch3d.py` shows them in 3D.
+`height.py` tests how much power it takes to go higher, `passing.py` shows one car flying over another, `highway.py` compares 10 cars with and without passing, and `watch3d.py` shows them in 3D. `landslide.py` holds the cars above a landslide, `launch.py` launches them over it, and the two `watch_` files show each one.
 
-Add `save` after `watch.py` or `watch3d.py` to save the animation as a GIF.
+Add `save` after any of the `watch` files to save the animation as a GIF.
 
 ## AI use
 
